@@ -261,3 +261,12 @@ a.card:hover{background:var(--green-light)}
   .quick-link+.quick-link{border-top:1px solid var(--line);border-left:0}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Calculadoras */
+.calc-box{background:var(--green-light);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:0 0 24px}
+.calc-box h2{margin-bottom:14px}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.calc-field label{display:block;font-weight:650;font-size:.92rem;margin-bottom:5px}
+.calc-field input,.calc-field select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.calc-result{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:16px;line-height:1.55}
+.calc-note{font-size:.88rem;color:var(--muted);margin-top:10px}
